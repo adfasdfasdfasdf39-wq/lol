@@ -1,0 +1,14 @@
+{
+  "name": "ProfileImpersonator",
+  "description": "Impersonate a Discord profile when chatting with a specific user",
+  "authors": [
+    {
+      "name": "Alex",
+      "id": "0"
+    }
+  ],
+  "main": "index.js",
+  "vendetta": {
+    "icon": "ic_badge_staff"
+  }
+}
