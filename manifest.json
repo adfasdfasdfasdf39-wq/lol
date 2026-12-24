@@ -1,8 +1,0 @@
-{
-  "name": "ProfileImpersonator",
-  "version": "1.0.0",
-  "description": "Impersonate a Discord profile when chatting with a specific user",
-  "author": "Alex",
-  "js": "https://raw.githubusercontent.com/adfasdfasdfasdf39-wq/lol/refs/heads/main/profile-impersonator.plugin.js",
-  "license": "MIT"
-}
